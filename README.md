@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Hamza Pervaiz 👋
 
-<!--
-**Hamza-Bhai/Hamza-Bhai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full Stack Software Engineer** from Karachi, Pakistan, with 6+ years of experience.
 
-Here are some ideas to get you started:
+I build web apps, mobile apps and Odoo modules. I'm open to full-time remote roles, roles in Karachi, and freelance or contract work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+
+- **Web:** React, Next.js, TypeScript, Angular, Tailwind CSS
+- **Backend:** Node.js, Express, FastAPI, PostgreSQL, MongoDB
+- **Mobile:** React Native, Kotlin, Jetpack Compose
+- **ERP:** Odoo (Python)
+- **Also:** Go, Electron, Jest, GitHub Actions
+
+## Open source projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Raftaaro Downloader](https://github.com/Hamza-Bhai/Raftaaro-Downloader) | Download manager for Windows | Electron, TypeScript, yt-dlp |
+| [Raftaaro Android](https://github.com/Hamza-Bhai/Raftaaro-Android) | Download manager for Android | Kotlin |
+| [JhatPat](https://github.com/Hamza-Bhai/jhatpat) | Phone to laptop file transfer over WiFi, no internet needed | Go, Kotlin |
+
+## Live projects
+
+- [WireframeToCode](https://wireframe-to-code-zeta.vercel.app): turns a wireframe into code
+- [Resumetry](https://resumetry-fe-next15.vercel.app): resume builder
+
+## At work
+
+- Truck Management System for a fleet of 20+ trucks (Next.js) and its React Native driver app
+- Ordering app used by 50K+ people (Next.js)
+- 3 custom Odoo modules for a client
+
+## Contact
+
+[Portfolio](https://hamza-portfolio-blue.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hamzapervaiz-dev)
