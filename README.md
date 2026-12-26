@@ -20,6 +20,10 @@ I build web apps, mobile apps and Odoo modules. I'm open to full-time remote rol
 | [Raftaaro Android](https://github.com/Hamza-Bhai/Raftaaro-Android) | Download manager for Android | Kotlin |
 | [JhatPat](https://github.com/Hamza-Bhai/jhatpat) | Phone to laptop file transfer over WiFi, no internet needed | Go, Kotlin |
 
+## Odoo module
+
+**Quotation Follow-up Sequence** (Odoo 19): schedules follow-up activities for quotations on day 3, 7 and 14, and stops when the quotation is confirmed, cancelled or expired. Submitted to the Odoo Apps Store.
+
 ## Live projects
 
 - [WireframeToCode](https://wireframe-to-code-zeta.vercel.app): turns a wireframe into code
